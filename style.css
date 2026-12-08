@@ -236,6 +236,19 @@ code {
 .list tr:first-child td { border-top: 0; }
 .list td.meta { width: 7.5rem; padding-right: 1.25rem; }
 
+.pub-links { margin: .5rem 0 0; }
+.content .pub-links a {
+  display: inline-block;
+  font: .75rem var(--mono);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: .2rem .55rem;
+}
+.content .pub-links a:hover { border-color: var(--accent); }
+
+.small strong { color: var(--fg); font-weight: 600; }
+
 .group + .group { margin-top: 2rem; }
 .group h3 { margin-bottom: .15rem; }
 
